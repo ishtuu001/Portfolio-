@@ -2,7 +2,7 @@
 
 Portfolio for the Parallel and Distributed Computing additional activity, Department of Software Engineering, University of Sindh, Jamshoro.
 
-- **Live site:** https://YOUR-SITE.vercel.app
+- **Live site:** https://ishtiaque-ahmed-portfolio.vercel.app/
 - **GitHub:** https://github.com/ishtuu001
 - **Tech:** HTML, CSS, vanilla JavaScript (no build step)
 
